@@ -6,7 +6,7 @@ Last Updated: 17.08.2017
 ## Results
 All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0).
 
-`Atmjeet's observations:`
+**Atmjeet's observations:**
 
 1. Detecting three modes
 (2, 1, 0), (1, 0, -1) and (-1, 0, -2) combinations are detectable 
