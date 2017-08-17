@@ -90,3 +90,5 @@ distribution is denser for high mass and \chi_1 for O_2 <O_1<O_0<O_m1<O_m2
 
 ## Summary 
 
+* We can detect 2 modes in a 'reasonably' large region. Therefore, our effort to figure out the angular parameters after filtering should work.
+* We can also detect 3 modes in certain cases, but that's additional information, and doesn't say much (or we coulnd't relate to) the physics of the system.
