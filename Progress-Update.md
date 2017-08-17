@@ -36,13 +36,15 @@ Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/u
 
 `(2, 0)`  \kappa < 0.6, m1 > 19. Approximately bails out (2,1,0) in the above section.
 
-`(1, 0)`  \kappa< 0.6, \chi_1 > .1, m1> 12
+`(1, 0)`  \kappa< 0.6, m1> 12
 
 `(0, -1)` \kappa < -0.2, m1 > 20
 
 `(-1, 1)` \kappa <0.2, m1 > 12
 
 `(-1,-2)` m1 > 30, \kappa < -0.3, \chi_1 >0.4 (Expected highly precessing and heavy systems)
+
+_> BH mass and spin alignment are the dominant factors in determining the overlap of the modes. Spin doesn't seem to play as crucial a role._
 
 ### Detecting only 1 mode
 Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_1_mode_snr_gr_than_8).
