@@ -2,6 +2,18 @@
 Last Updated: 17.08.2017
 
 ## Investigations
+The goal was to investigate:
+1. How many modes can be detected at the same time? Can we detect (SNR > 8) 3 modes in any case?
+2. If we can detect more than 2 modes at once, in what n-volume of the 5-dimensional parameter space do are these modes visible together? 
+
+Why did we want to investigate this?
+
+* Detecting at least 2 modes is crucial for inferring the angular parameters in the sky. With 3 modes, you'll have redundancy, and therefore, hopefully, a narrower bound on the error.
+* Because it's new; no one has said anything about this before...
+
+What we computed?
+* Computed the overlaps of all the modes with the full waveform, in **certain** combinations of 2-dimensional parameter spaces, that are subsets of the entire parameter space.
+* To claim detectability, we used [FIXME]
 
 ## Results
 All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0). The following are Atmjeet's observations.
@@ -20,25 +32,26 @@ m1>42, \chi_1> .5, \kappa <-.4 , \alpha_0 periodic contribution visible,
  
 ### Detecting 2 modes 
 > Quick summary: (2,-1), (2,-2), (1,-2), (0,-2) combinations are **not** detectable.
- 
-`(0, -1)`
-\kappa< -.2, .75 <\theta_J< 2.25, m1> 20, Psi_J- all, \alpha_0- all SNR< 19.6, \chi_1> .25
-
-`(1, 0)` 
-\kappa< 0.6, \chi_1 > .1, m1> 12, .75 <\theta_J< 2.25, \alpha_0, psi_J- all
-
-`(1,-1)`
-\kappa <0.2, \chi_1 >.175, .75 <\theta_J< 2.25, m1>12, \alpha_0-psi_j- all
-
-`(2, 0)`
-\kappa < 0.6, \chi_1-\kappa -> Higher \kappa higher \chi_1 funnel structure,  \chi_1 > .15, 0.75 <\theta_J< 2.25, parabolic structure in \kappa-\theta_J plane with density higher towards  high \kappa. Psi_J shows effects in amplitude across.
 
 `(2, 1)` 
 m1>12, parabolic strip around \theta_JJ for \kappa< 0.8 ,  0.75 <\theta_J< 2.25 while for
 \kappa<0.6 regions in 1.25<\theta_J<1.752 is absent, Funnel structure in \chi_1-\kappa, for
 \kappa<.2 nothing in present in \chi_1>.4
 
-`(-1,-2)` m1> 30 (1 or two point above 25 also), \theta_J ~0.5 or 2.5, \kappa < -0.3, \chi_1 >0.4, High m1, high \chi_1, lower -ve \kappa
+`(2, 0)`
+\kappa < 0.6, \chi_1-\kappa -> Higher \kappa higher \chi_1 funnel structure,  \chi_1 > .15, 0.75 <\theta_J< 2.25, parabolic structure in \kappa-\theta_J plane with density higher towards  high \kappa. Psi_J shows effects in amplitude across.
+
+`(1, 0)` 
+\kappa< 0.6, \chi_1 > .1, m1> 12, .75 <\theta_J< 2.25, \alpha_0, psi_J- all
+
+`(0, -1)`
+\kappa< -.2, .75 <\theta_J< 2.25, m1> 20, Psi_J- all, \alpha_0- all SNR< 19.6, \chi_1> .25
+
+`(-1, 1)`
+\kappa <0.2, \chi_1 >.175, .75 <\theta_J< 2.25, m1>12, \alpha_0-psi_j - all
+
+`(-1,-2)` 
+m1> 30 (1 or two point above 25 also), \theta_J ~0.5 or 2.5, \kappa < -0.3, \chi_1 >0.4, High m1, high \chi_1, lower -ve \kappa
 
 ### Detecting only 1 mode
 
