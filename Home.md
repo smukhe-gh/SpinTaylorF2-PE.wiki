@@ -4,11 +4,9 @@ Last Updated: 17.08.2017
 ## Investigations
 
 ## Results
-All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0).
+All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0). The following are Atmjeet's observations.
 
-**Atmjeet's observations:**
-
-1. Detecting three modes
+### Detecting 3 modes
 (2, 1, 0), (1, 0, -1) and (-1, 0, -2) combinations are detectable 
 
 2, 1, 0:                   \kappa< 0.6, m1>22, \chi_1 >.1, 1.0 < \theta_J < 2.14 (absent) ,  .75<\theta_J<1,
@@ -19,7 +17,7 @@ All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jn
  
 1,-1,-2 :                 m1>42, \chi_1> .5, \kappa <-.4 , \alpha_0 periodic contribution visible,
  
-2. Detecting two modes: 
+### Detecting two modes: 
 (2,-1), (2,-2), (1,-2), (0,-2) combinations are not detectable
  
 0, -1:      \kappa< -.2, .75 <\theta_J< 2.25, m1> 20, Psi_J- all, \alpha_0- all SNR< 19.6, \chi_1> .25
@@ -34,7 +32,9 @@ Towards  high \kappa. Psi_J shows effects in amplitude across
 -1,-2:     m1> 30 (1 or two point above 25 also), \theta_J ~0.5 or 2.5, \kappa < -0.3, \chi_1 >0.4
                 High m1, high \chi_1, lower -ve \kappa
 
-3. Only one mode is detectable
+### Detecting only 1 mode!
+
+[alpha_test](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AAAOrNaPm7J4uhQoUkfk4QJza/Only_1_mode_snr_gr_than_8/alpha0_chi1.png?dl=0)
 Two-parameter planes:
 \alpha_0-\chi_1: uniform in \alpha_0. Lower \chi_1 cut-off for O_1< O_0 <O_m1 < O_m2
 \alpha_0-m1: uniform in \alpha_0. Lower \m1 cut-off for 8 < 10 < 15 < 22 in the same order as above
