@@ -1,1 +1,1 @@
-# SpinTaylorF2 Summary
+# SpinTaylorF2 [Result summary]
