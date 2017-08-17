@@ -1,5 +1,9 @@
 # SpinTaylorF2 Update
-### 17.08.2017
+Last Updated: 17.08.2017
 
-***
-## We investigated
+## Investigations
+
+## Results
+
+## Summary 
+
