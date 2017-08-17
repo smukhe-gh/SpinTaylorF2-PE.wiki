@@ -18,7 +18,8 @@ What we computed?
 ## Results
 All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0). The following are Atmjeet's observations.
 
-### Detecting 3 modes
+### Detecting 3 modes 
+Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_3_modes_snr_gr_than_8).
 > Quick summary: (2, 1, 0), (1, 0, -1) and (-1, 0, -2) combinations are detectable.
 
 `(2, 1, 0)`
