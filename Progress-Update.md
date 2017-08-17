@@ -12,11 +12,11 @@ Why did we want to investigate this?
 * Because it's new; no one has said anything about this before...
 
 What we computed?
-* Computed the overlaps of all the modes with the full waveform, in **certain** combinations of 2-dimensional parameter spaces, that are subsets of the entire parameter space.
-* To claim detectability, we used [FIXME]
+* Computed the SNR of all the modes with the full waveform, in **certain** combinations of 2-dimensional parameter spaces, that are subsets of the entire parameter space, and then plotted the SNR space.
+* To claim detectability, we used SNR_m > 8.
 
 ## Results
-All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0). The following are Atmjeet's observations.
+All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AABAiDOgL_NYivvmnQgr7xKWa?dl=0). The following are Atmjeet's observations:
 
 ### Detecting 3 modes 
 Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_3_modes_snr_gr_than_8).
@@ -28,7 +28,7 @@ Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/u
 `(1, 0,-1)`
 \kappa> 0.1, m1> 20, \chi_1> .2, 1.0 < \theta_J < 2.14, psi_J, \alpha_0 are mostly uniform. Population density is comparable to (2, 1, 0)
 
-`(1,-1,-2)` 
+`(-1, 0,-2)` 
 m1>42, \chi_1> .5, \kappa <-.4 , \alpha_0 periodic contribution visible,
  
 ### Detecting 2 modes 
