@@ -56,27 +56,37 @@ m1> 30 (1 or two point above 25 also), \theta_J ~0.5 or 2.5, \kappa < -0.3, \chi
 ### Detecting only 1 mode
 
 Two-parameter planes:
-\alpha_0-\chi_1: uniform in \alpha_0. Lower \chi_1 cut-off for O_1< O_0 <O_m1 < O_m2
-\alpha_0-m1: uniform in \alpha_0. Lower \m1 cut-off for 8 < 10 < 15 < 22 in the same order as above
-\kapaa-\alpha_0: uniform in \alpha_0  upper cut-off in \kappa .9 > .6 > .2> -.2 in the same order
-\kappa-\chi_1:  Low density of O_2 at \kappa <.2 , \kappa> 0.8
+
+`\alpha_0-\chi_1 `
+uniform in \alpha_0. Lower \chi_1 cut-off for O_1< O_0 <O_m1 < O_m2
+
+`\alpha_0-m1 `
+uniform in \alpha_0. Lower \m1 cut-off for 8 < 10 < 15 < 22 in the same order as above
+
+`\kapaa-\alpha_0`
+uniform in \alpha_0  upper cut-off in \kappa .9 > .6 > .2> -.2 in the same order
+
+`\kappa-\chi_1`
+Low density of O_2 at \kappa <.2 , \kappa> 0.8
  O_1----- \kappa <0.8, \chi_1 >0.1
                 O_0 -----  \kappa <0.6, \chi_1 > 0.3
               O_m1 ---- \kappa <.2 , \chi_1 > .3
                 O_m2 -- \kappa < -.2, \chi_1 > .35
            Except O_2 and O_1 densities are higher towards high \chi_1 values and low \kappa.
-\kappa-psi_J:  similar \kappa trend,  along psi_j functional behaviour of amplitude. More visible for     
+
+`\kappa-psi_J  `
+Similar \kappa trend,  along psi_j functional behaviour of amplitude. More visible for     
                 O_1 and O_0
-\kappa-\theta_J: Similar trend in \kappa .
-Along \theta_J: O_2 and O_0 peaks around 0 and 180. Difference is O_2 for higher \kappa O_m2 for \kappa<-0.2
-                                O_1 , O_m1 and O_0 peaks near 90. O_1 spreads till higher \kappa and O_m1 for
+
+`\kappa-\theta_J`
+Similar trend in \kappa. Along \theta_J: O_2 and O_0 peaks around 0 and 180. Difference is O_2 for higher \kappa O_m2 for \kappa<-0.2. O_1 , O_m1 and O_0 peaks near 90. O_1 spreads till higher \kappa and O_m1 for
 \kappa <0.2 ,# O_0 peaks at 90 and has spread for lower \kappa than O_1 and much
- narrower along \theta_J too.
-m1-\chi_1: distribution is denser for high mass and \chi_1 for O_2 <O_1<O_0<O_m1<O_m2
+narrower along \theta_J too.
+
+`m1-\chi_1 `
+distribution is denser for high mass and \chi_1 for O_2 <O_1<O_0<O_m1<O_m2
 \kappa- m1, psi_j-\alpha_0, psi_J-\chi_1, psi_J-m1, \theta_J-\alpha_0, \theta_J-\chi_1, \theta_J-m1:  All has combined effect of individual parameters
 \theta_J-Psi_J: combined effect, visible in O_2 amplitude.
-
-![Image of Yaktocat](https://www.dropbox.com/sh/lgdmi5o3jnno8pm/AADqKax-SIJhvop96KYbBf6Ra/Only_1_mode_snr_gr_than_8?dl=0&preview=thetaJ_chi1.png)
 
 ## Summary 
 
