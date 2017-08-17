@@ -32,6 +32,7 @@ Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/u
 m1>42, \chi_1> .5, \kappa <-.4 , \alpha_0 periodic contribution visible,
  
 ### Detecting 2 modes 
+Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_2_modes_snr_gr_than_8).
 > Quick summary: (2,-1), (2,-2), (1,-2), (0,-2) combinations are **not** detectable.
 
 `(2, 1)` 
@@ -55,7 +56,7 @@ m1>12, parabolic strip around \theta_JJ for \kappa< 0.8 ,  0.75 <\theta_J< 2.25 
 m1> 30 (1 or two point above 25 also), \theta_J ~0.5 or 2.5, \kappa < -0.3, \chi_1 >0.4, High m1, high \chi_1, lower -ve \kappa
 
 ### Detecting only 1 mode
-
+Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_1_mode_snr_gr_than_8).
 Two-parameter planes:
 
 `\alpha_0-\chi_1 `
