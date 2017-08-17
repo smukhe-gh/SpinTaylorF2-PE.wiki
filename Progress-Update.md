@@ -32,25 +32,17 @@ Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/u
 Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_2_modes_snr_gr_than_8).
 > Quick summary: (2,-1), (2,-2), (1,-2), (0,-2) combinations are **not** detectable.
 
-`(2, 1)` 
-m1>12, parabolic strip around \theta_JJ for \kappa< 0.8 ,  0.75 <\theta_J< 2.25 while for
-\kappa<0.6 regions in 1.25<\theta_J<1.752 is absent, Funnel structure in \chi_1-\kappa, for
-\kappa<.2 nothing in present in \chi_1>.4
+`(2, 1)` m1 > 12, \kappa < 0.8
 
-`(2, 0)`
-\kappa < 0.6, \chi_1-\kappa -> Higher \kappa higher \chi_1 funnel structure,  \chi_1 > .15, 0.75 <\theta_J< 2.25, parabolic structure in \kappa-\theta_J plane with density higher towards  high \kappa. Psi_J shows effects in amplitude across.
+`(2, 0)`  \kappa < 0.6, m1 > 19. Approximately bails out (2,1,0) in the above section.
 
-`(1, 0)` 
-\kappa< 0.6, \chi_1 > .1, m1> 12, .75 <\theta_J< 2.25, \alpha_0, psi_J- all
+`(1, 0)`  \kappa< 0.6, \chi_1 > .1, m1> 12
 
-`(0, -1)`
-\kappa< -.2, .75 <\theta_J< 2.25, m1> 20, Psi_J- all, \alpha_0- all SNR< 19.6, \chi_1> .25
+`(0, -1)` \kappa < -0.2, m1 > 20
 
-`(-1, 1)`
-\kappa <0.2, \chi_1 >.175, .75 <\theta_J< 2.25, m1>12, \alpha_0-psi_j - all
+`(-1, 1)` \kappa <0.2, m1 > 12
 
-`(-1,-2)` 
-m1> 30 (1 or two point above 25 also), \theta_J ~0.5 or 2.5, \kappa < -0.3, \chi_1 >0.4, High m1, high \chi_1, lower -ve \kappa
+`(-1,-2)` m1 > 30, \kappa < -0.3, \chi_1 >0.4 (Expected highly precessing and heavy systems)
 
 ### Detecting only 1 mode
 Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_1_mode_snr_gr_than_8).
