@@ -22,14 +22,11 @@ All the codes and figures are in [Dropbox](https://www.dropbox.com/sh/lgdmi5o3jn
 Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_3_modes_snr_gr_than_8).
 > Quick summary: (2, 1, 0), (1, 0, -1) and (-1, 0, -2) combinations are detectable.
 
-`(2, 1, 0)`
-\kappa< 0.6, m1>22, \chi_1 >.1, 1.0 < \theta_J < 2.14 (absent), 0.75<\theta_J<1, 2.14<\theta_J<2.5, \kappa-\chi_1 funnel, population density higher towards high \kappa higher m1.
+`(2, 1, 0)` \kappa < 0.6 (not for aligned spins), BH Mass > 22
 
-`(1, 0,-1)`
-\kappa> 0.1, m1> 20, \chi_1> .2, 1.0 < \theta_J < 2.14, psi_J, \alpha_0 are mostly uniform. Population density is comparable to (2, 1, 0)
+`(1, 0,-1)` \kappa < 0.0 (now pushed to much lower values), m1 > 20
 
-`(-1, 0,-2)` 
-m1>42, \chi_1> .5, \kappa <-.4 , \alpha_0 periodic contribution visible,
+`(-1, 0,-2)` There are hardly any points, but detectable if we are extraordinarily lucky.
  
 ### Detecting 2 modes 
 Find the plots [here](https://github.com/soham1112/SpinTaylorF2-PE/tree/master/updates/Only_2_modes_snr_gr_than_8).
