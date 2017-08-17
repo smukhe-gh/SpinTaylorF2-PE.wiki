@@ -1,1 +1,2 @@
-# SpinTaylorF2 Update ### [17.8.2017]
+# SpinTaylorF2 Update
+### 17.08.2017
