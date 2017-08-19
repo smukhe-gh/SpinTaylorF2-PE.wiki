@@ -84,4 +84,52 @@ distribution is denser for high mass and \chi_1 for O_2 <O_1<O_0<O_m1<O_m2
 ## Summary 
 
 * We can detect 2 modes in a 'reasonably' large region. Therefore, our effort to figure out the angular parameters after filtering should work.
-* We can also detect 3 modes in certain cases, but that's additional information, and doesn't say much (or we coulnd't relate to) the physics of the system.
+* We can also detect 3 modes in certain cases, but that's additional information, and doesn't say much (or we couldn't relate to) the physics of the system.
+
+# Computing probabilities 
+
+After scaling the distances and setting the SNR threshold at 5 we found the probabilities to be
+
+### 2 modes
+
+`2 	1 	 :	 0.0219`
+
+`2 	0 	 :	 0.00712`
+
+`2 	-1 	 :	 0.00196`
+
+`2 	-2 	 :	 0.0008`
+
+`1 	0 	 :	 0.01192`
+
+`1 	-1 	 :	 0.00954`
+
+`1 	-2 	 :	 0.0013`
+
+`0 	-1 	 :	 0.0054`
+
+`0 	-2 	 :	 0.00098`
+
+`-1 	-2 	 :	 0.00166`
+
+### 3 modes
+
+`2 	1 	0 	 :	 0.0057`
+
+`2 	1 	-1 	 :	 0.00232`
+
+`2 	1 	-2 	 :	 0.00058`
+
+`2 	0 	-1 	 :	 0.00162`
+
+`2 	0 	-2 	 :	 0.00036`
+
+`2 	-1 	-2 	 :	 0.0006`
+
+`1 	0 	-1 	 :	 0.00446`
+
+`1 	0 	-2 	 :	 0.00058`
+
+`1 	-1 	-2 	 :	 0.00098`
+
+`0 	-1 	-2 	 :	 0.00082`
